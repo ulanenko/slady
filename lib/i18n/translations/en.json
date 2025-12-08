@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Slady — Sock Blockers for Knitted Socks",
+    "description": "Create perfect blockers for drying knitted socks. Free 3D model generator customized to your size."
+  },
+  "hero": {
+    "badge": "Free Generator",
+    "title": "Perfect Shape",
+    "titleHighlight": "for Your Socks.",
+    "description": "Create your own blocker template for drying knitted socks and print it on a 3D printer.",
+    "descriptionBold": "Free and precise.",
+    "cta": "Create My Template",
+    "heroImageAlt": "Blockers for knitted socks"
+  },
+  "benefits": {
+    "title": "Why is This Better Than Cardboard?",
+    "subtitle": "After washing, knitted socks can shrink, deform, or look messy. A 3D-printed blocker solves all these problems.",
+    "waterproof": {
+      "title": "Waterproof",
+      "description": "PETG plastic is completely waterproof — perfect for drying wet items."
+    },
+    "anatomical": {
+      "title": "Anatomical Shape",
+      "description": "The precise foot shape ensures a perfect fit for your product."
+    },
+    "fastDrying": {
+      "title": "Fast Drying",
+      "description": "The mesh pattern allows air to circulate freely around the item."
+    }
+  },
+  "generator": {
+    "title": "Create Your Template",
+    "subtitle": "Select parameters and go to the generator",
+    "sizeLabel": "Size",
+    "patternLabel": "Pattern",
+    "patternSolid": "Solid",
+    "patternMesh": "Mesh (Recommended!)",
+    "cta": "Download STL File (Free)",
+    "previewAlt": "Blocker preview"
+  },
+  "instructions": {
+    "title": "What to Do with the File?",
+    "hasPrinter": {
+      "title": "Have a 3D Printer",
+      "description": "Load the downloaded STL file into your slicer. We recommend PETG or PLA plastic.",
+      "tip": "Tip:",
+      "tipText": "Print with 3-4mm thickness for sufficient rigidity."
+    },
+    "noPrinter": {
+      "title": "No 3D Printer",
+      "description": "No problem! Here's what you can do:",
+      "option1": "Ask a friend with a printer",
+      "option2": "Find a 3D printing studio in your city",
+      "option3": "Order from private makers online"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "q1": {
+      "question": "Is it really free?",
+      "answer": "Yes, you can generate as many models as you like. This project was created to help crafters."
+    },
+    "q2": {
+      "question": "Which plastic is safe?",
+      "answer": "For drying wet items, PETG plastic is best (it's waterproof) or PLA (the most popular and eco-friendly)."
+    },
+    "q3": {
+      "question": "Can I use a hair dryer?",
+      "answer": "No, hot air can deform the plastic. Dry at room temperature."
+    },
+    "q4": {
+      "question": "Do I need a 3D printer?",
+      "answer": "No! You can order printing at any 3D printing studio in your city or find a maker online."
+    }
+  },
+  "footer": {
+    "madeWith": "Made with love for knitting 🧶",
+    "github": "GitHub"
+  },
+  "generatorPage": {
+    "backToHome": "Back to Home",
+    "title": "Blocker Generator",
+    "subtitle": "Customize parameters and create a 3D model for your size",
+    "preview": "3D Preview",
+    "modelLoaded": "Model loaded",
+    "waitingGeneration": "Waiting for generation...",
+    "sizeEU": "Size (EU)",
+    "lengthMM": "Length (mm)",
+    "toeWidthMM": "Toe Width (mm)",
+    "fileSizeKB": "File Size (KB)",
+    "footerText": "Made with love for knitting 🧶",
+    "generationError": "Generation Error"
+  },
+  "controls": {
+    "shoeSize": "Shoe Size",
+    "quickSelect": "Quick Select (EU Size)",
+    "customSize": "Custom Size",
+    "designOptions": "Design Options",
+    "thickness": "Thickness",
+    "borderWidth": "Border Width",
+    "holeSize": "Hole Size",
+    "holeSpacing": "Hole Spacing",
+    "showSizeHeart": "Show Size & Heart",
+    "mm": "mm"
+  },
+  "export": {
+    "title": "Export",
+    "generateSTL": "Generate STL",
+    "generating": "Generating...",
+    "download": "Download",
+    "showCode": "Show OpenSCAD Code",
+    "generatingBlocker": "Generating blocker...",
+    "mayTakeFewSeconds": "This may take a few seconds",
+    "clickToGenerate": "Click \"Generate STL\" to create your blocker",
+    "dragToRotate": "Drag to rotate • Scroll to zoom"
+  }
+}
+

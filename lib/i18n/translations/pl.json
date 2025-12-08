@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Slady — Blokery do dzianinowych skarpetek",
+    "description": "Stwórz idealne blokery do suszenia dzianinowych skarpetek. Darmowy generator modeli 3D dostosowanych do Twojego rozmiaru."
+  },
+  "hero": {
+    "badge": "Darmowy generator",
+    "title": "Idealny kształt",
+    "titleHighlight": "Twoich skarpetek.",
+    "description": "Stwórz własny szablon blokera do suszenia dzianinowych skarpetek i wydrukuj go na drukarce 3D.",
+    "descriptionBold": "Za darmo i precyzyjnie.",
+    "cta": "Stwórz mój szablon",
+    "heroImageAlt": "Blokery do dzianinowych skarpetek"
+  },
+  "benefits": {
+    "title": "Dlaczego to lepsze niż karton?",
+    "subtitle": "Po praniu dzianinowe skarpetki mogą się skurczyć, zdeformować lub wyglądać nieestetycznie. Bloker wydrukowany w 3D rozwiązuje wszystkie te problemy.",
+    "waterproof": {
+      "title": "Wodoodporny",
+      "description": "Plastik PETG jest całkowicie wodoodporny — idealny do suszenia mokrych rzeczy."
+    },
+    "anatomical": {
+      "title": "Anatomiczny kształt",
+      "description": "Precyzyjny kształt stopy zapewnia idealne dopasowanie Twojego wyrobu."
+    },
+    "fastDrying": {
+      "title": "Szybkie suszenie",
+      "description": "Wzór siatkowy pozwala powietrzu swobodnie krążyć wokół wyrobu."
+    }
+  },
+  "generator": {
+    "title": "Stwórz swój szablon",
+    "subtitle": "Wybierz parametry i przejdź do generatora",
+    "sizeLabel": "Rozmiar",
+    "patternLabel": "Wzór",
+    "patternSolid": "Pełny",
+    "patternMesh": "Siatka (Zalecane!)",
+    "cta": "Pobierz plik STL (Za darmo)",
+    "previewAlt": "Podgląd blokera"
+  },
+  "instructions": {
+    "title": "Co zrobić z plikiem?",
+    "hasPrinter": {
+      "title": "Mam drukarkę 3D",
+      "description": "Załaduj pobrany plik STL do slicera. Zalecamy plastik PETG lub PLA.",
+      "tip": "Wskazówka:",
+      "tipText": "Drukuj z grubością 3-4 mm dla wystarczającej sztywności."
+    },
+    "noPrinter": {
+      "title": "Nie mam drukarki 3D",
+      "description": "Nie ma problemu! Oto co możesz zrobić:",
+      "option1": "Poproś znajomego z drukarką",
+      "option2": "Znajdź studio druku 3D w swoim mieście",
+      "option3": "Zamów u prywatnych wykonawców online"
+    }
+  },
+  "faq": {
+    "title": "Często zadawane pytania",
+    "q1": {
+      "question": "Czy to naprawdę za darmo?",
+      "answer": "Tak, możesz generować dowolną liczbę modeli. Ten projekt został stworzony, aby pomagać rękodzielniczkom."
+    },
+    "q2": {
+      "question": "Jaki plastik jest bezpieczny?",
+      "answer": "Do suszenia mokrych rzeczy najlepszy jest plastik PETG (jest wodoodporny) lub PLA (najpopularniejszy i ekologiczny)."
+    },
+    "q3": {
+      "question": "Czy mogę suszyć suszarką?",
+      "answer": "Nie, gorące powietrze może zdeformować plastik. Suszyć w temperaturze pokojowej."
+    },
+    "q4": {
+      "question": "Czy potrzebuję drukarki 3D?",
+      "answer": "Nie! Możesz zamówić druk w dowolnym studio druku 3D w swoim mieście lub znaleźć wykonawcę online."
+    }
+  },
+  "footer": {
+    "madeWith": "Stworzone z miłością do dziania 🧶",
+    "github": "GitHub"
+  },
+  "generatorPage": {
+    "backToHome": "Strona główna",
+    "title": "Generator blokerów",
+    "subtitle": "Dostosuj parametry i stwórz model 3D do swojego rozmiaru",
+    "preview": "Podgląd 3D",
+    "modelLoaded": "Model załadowany",
+    "waitingGeneration": "Oczekiwanie na generację...",
+    "sizeEU": "Rozmiar (EU)",
+    "lengthMM": "Długość (mm)",
+    "toeWidthMM": "Szerokość palców (mm)",
+    "fileSizeKB": "Rozmiar pliku (KB)",
+    "footerText": "Stworzone z miłością do dziania 🧶",
+    "generationError": "Błąd generacji"
+  },
+  "controls": {
+    "shoeSize": "Rozmiar buta",
+    "quickSelect": "Szybki wybór (rozmiar EU)",
+    "customSize": "Dokładny rozmiar",
+    "designOptions": "Opcje projektu",
+    "thickness": "Grubość",
+    "borderWidth": "Szerokość ramki",
+    "holeSize": "Rozmiar otworów",
+    "holeSpacing": "Odstęp między otworami",
+    "showSizeHeart": "Pokaż rozmiar i serce",
+    "mm": "mm"
+  },
+  "export": {
+    "title": "Eksport",
+    "generateSTL": "Generuj STL",
+    "generating": "Generowanie...",
+    "download": "Pobierz",
+    "showCode": "Pokaż kod OpenSCAD",
+    "generatingBlocker": "Generowanie blokera...",
+    "mayTakeFewSeconds": "To może potrwać kilka sekund",
+    "clickToGenerate": "Kliknij «Generuj STL» aby utworzyć bloker",
+    "dragToRotate": "Przeciągnij aby obrócić • Przewiń aby powiększyć"
+  }
+}
+
