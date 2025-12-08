@@ -31,9 +31,9 @@
   "colors": {
     "title": "Drukuj w dowolnym kolorze",
     "subtitle": "Dopasuj blokery do swojego stylu. Działa z każdym kolorem filamentu!",
-    "color1": "Klasyczna terakota",
-    "color2": "Szałwiowa zieleń",
-    "color3": "Delikatny róż"
+    "color1": "Śnieżnobiały",
+    "color2": "Bordowy",
+    "color3": "Granatowy"
   },
   "generator": {
     "title": "Stwórz swój szablon",

@@ -8,9 +8,9 @@ import LanguageSwitcher from './components/LanguageSwitcher';
 const sizeRanges = ['35-36', '37-38', '39-40', '40-42', '43-44', '45-46'];
 
 const colorVariants = [
-  { id: 'terracotta', color: '#de5a16', bgGradient: 'from-orange-50 to-amber-50' },
-  { id: 'sage', color: '#6b8f71', bgGradient: 'from-green-50 to-emerald-50' },
-  { id: 'pink', color: '#e8a4b8', bgGradient: 'from-pink-50 to-rose-50' },
+  { id: 'white', image: '/blocker-white.png', bgGradient: 'from-slate-100 to-slate-50' },
+  { id: 'burgundy', image: '/blocker-burgundy.png', bgGradient: 'from-red-50 to-rose-50' },
+  { id: 'navy', image: '/blocker-navy.png', bgGradient: 'from-blue-50 to-indigo-50' },
 ];
 
 export default function LandingPage() {
@@ -184,34 +184,16 @@ export default function LandingPage() {
                     }`}
                   >
                     <div 
-                      className={`w-40 h-56 md:w-56 md:h-80 rounded-3xl bg-gradient-to-b ${variant.bgGradient} p-4 md:p-6 shadow-lg transition-shadow duration-300 ${
+                      className={`w-40 h-56 md:w-56 md:h-80 rounded-3xl bg-gradient-to-b ${variant.bgGradient} overflow-hidden shadow-lg transition-shadow duration-300 ${
                         isActive ? 'shadow-2xl' : ''
                       }`}
                     >
-                      {/* Blocker SVG illustration */}
-                      <svg 
-                        viewBox="0 0 100 140" 
-                        className="w-full h-full drop-shadow-md"
+                      <img 
+                        src={variant.image}
+                        alt={colorLabels[index]}
+                        className="w-full h-full object-cover"
                         style={{ filter: isActive ? 'drop-shadow(0 4px 12px rgba(0,0,0,0.15))' : undefined }}
-                      >
-                        {/* Blocker shape */}
-                        <path
-                          d="M15 135 L15 60 Q15 20 50 15 Q85 20 85 60 L85 135 Q85 138 82 138 L18 138 Q15 138 15 135 Z"
-                          fill={variant.color}
-                          stroke={variant.color}
-                          strokeWidth="2"
-                        />
-                        {/* Mesh pattern dots */}
-                        <g fill="rgba(255,255,255,0.3)">
-                          {[30, 50, 70].map(x => 
-                            [45, 65, 85, 105].map(y => (
-                              <circle key={`${x}-${y}`} cx={x} cy={y} r="3" />
-                            ))
-                          )}
-                        </g>
-                        {/* Hole at top */}
-                        <ellipse cx="50" cy="25" rx="8" ry="4" fill="rgba(255,255,255,0.4)" />
-                      </svg>
+                      />
                     </div>
                     {isActive && (
                       <p className="text-center mt-4 text-slate-700 font-medium text-sm md:text-base">
