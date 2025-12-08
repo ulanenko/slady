@@ -28,6 +28,13 @@
       "description": "The mesh pattern allows air to circulate freely around the item."
     }
   },
+  "colors": {
+    "title": "Print in Any Color",
+    "subtitle": "Match your blockers to your style. Works with any filament color!",
+    "color1": "Classic Terracotta",
+    "color2": "Sage Green",
+    "color3": "Soft Pink"
+  },
   "generator": {
     "title": "Create Your Template",
     "subtitle": "Select parameters and go to the generator",

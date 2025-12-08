@@ -1,17 +1,32 @@
 'use client';
 
 import Link from 'next/link';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 import LanguageSwitcher from './components/LanguageSwitcher';
 
 const sizeRanges = ['35-36', '37-38', '39-40', '40-42', '43-44', '45-46'];
+
+const colorVariants = [
+  { id: 'terracotta', color: '#de5a16', bgGradient: 'from-orange-50 to-amber-50' },
+  { id: 'sage', color: '#6b8f71', bgGradient: 'from-green-50 to-emerald-50' },
+  { id: 'pink', color: '#e8a4b8', bgGradient: 'from-pink-50 to-rose-50' },
+];
 
 export default function LandingPage() {
   const { t } = useLanguage();
   const [selectedSize, setSelectedSize] = useState('39-40');
   const [selectedPattern, setSelectedPattern] = useState('mesh');
   const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const [activeColor, setActiveColor] = useState(0);
+
+  // Auto-rotate carousel
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveColor((prev) => (prev + 1) % colorVariants.length);
+    }, 3000);
+    return () => clearInterval(interval);
+  }, []);
 
   const patternTypes = [
     { id: 'solid', name: t('generator.patternSolid') },
@@ -95,7 +110,7 @@ export default function LandingPage() {
                 {t('hero.cta')}
                 <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-                </svg>
+              </svg>
               </Link>
             </div>
             
@@ -138,6 +153,91 @@ export default function LandingPage() {
                 <p className="text-slate-600 leading-relaxed">{benefit.description}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Color Showcase Section */}
+      <section className="py-20 bg-white overflow-hidden">
+        <div className="max-w-7xl mx-auto px-6">
+          <h2 className="text-3xl md:text-4xl font-bold text-center text-slate-800 mb-4">
+            {t('colors.title')}
+          </h2>
+          <p className="text-center text-slate-500 mb-12 max-w-2xl mx-auto">
+            {t('colors.subtitle')}
+          </p>
+          
+          {/* Carousel */}
+          <div className="relative max-w-4xl mx-auto">
+            <div className="flex justify-center items-center gap-6 md:gap-10">
+              {colorVariants.map((variant, index) => {
+                const isActive = index === activeColor;
+                const colorLabels = [t('colors.color1'), t('colors.color2'), t('colors.color3')];
+                return (
+                  <button
+                    key={variant.id}
+                    onClick={() => setActiveColor(index)}
+                    className={`relative transition-all duration-500 ease-out ${
+                      isActive 
+                        ? 'scale-100 z-10' 
+                        : 'scale-75 opacity-60 hover:opacity-80'
+                    }`}
+                  >
+                    <div 
+                      className={`w-40 h-56 md:w-56 md:h-80 rounded-3xl bg-gradient-to-b ${variant.bgGradient} p-4 md:p-6 shadow-lg transition-shadow duration-300 ${
+                        isActive ? 'shadow-2xl' : ''
+                      }`}
+                    >
+                      {/* Blocker SVG illustration */}
+                      <svg 
+                        viewBox="0 0 100 140" 
+                        className="w-full h-full drop-shadow-md"
+                        style={{ filter: isActive ? 'drop-shadow(0 4px 12px rgba(0,0,0,0.15))' : undefined }}
+                      >
+                        {/* Blocker shape */}
+                        <path
+                          d="M15 135 L15 60 Q15 20 50 15 Q85 20 85 60 L85 135 Q85 138 82 138 L18 138 Q15 138 15 135 Z"
+                          fill={variant.color}
+                          stroke={variant.color}
+                          strokeWidth="2"
+                        />
+                        {/* Mesh pattern dots */}
+                        <g fill="rgba(255,255,255,0.3)">
+                          {[30, 50, 70].map(x => 
+                            [45, 65, 85, 105].map(y => (
+                              <circle key={`${x}-${y}`} cx={x} cy={y} r="3" />
+                            ))
+                          )}
+                        </g>
+                        {/* Hole at top */}
+                        <ellipse cx="50" cy="25" rx="8" ry="4" fill="rgba(255,255,255,0.4)" />
+                      </svg>
+                    </div>
+                    {isActive && (
+                      <p className="text-center mt-4 text-slate-700 font-medium text-sm md:text-base">
+                        {colorLabels[index]}
+                      </p>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+            
+            {/* Carousel indicators */}
+            <div className="flex justify-center gap-2 mt-8">
+              {colorVariants.map((_, index) => (
+                <button
+                  key={index}
+                  onClick={() => setActiveColor(index)}
+                  className={`w-2 h-2 rounded-full transition-all duration-300 ${
+                    index === activeColor 
+                      ? 'w-8 bg-terracotta-500' 
+                      : 'bg-cream-300 hover:bg-cream-400'
+                  }`}
+                  aria-label={`Color ${index + 1}`}
+                />
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -207,7 +307,7 @@ export default function LandingPage() {
                     className="w-full inline-flex items-center justify-center gap-3 px-8 py-4 bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold rounded-xl transition-all duration-300 shadow-lg shadow-terracotta-500/25 hover:shadow-terracotta-600/30"
                   >
                     {t('generator.cta')}
-                    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                     </svg>
                   </Link>
@@ -284,7 +384,7 @@ export default function LandingPage() {
               </div>
             </div>
           </div>
-        </div>
+              </div>
       </section>
 
       {/* FAQ Section */}
@@ -325,11 +425,11 @@ export default function LandingPage() {
                 </div>
               </div>
             ))}
-          </div>
+            </div>
         </div>
       </section>
 
-      {/* Footer */}
+        {/* Footer */}
       <footer className="py-12 bg-slate-800">
         <div className="max-w-7xl mx-auto px-6 text-center">
           <p className="text-slate-400 text-lg mb-4">
@@ -347,7 +447,7 @@ export default function LandingPage() {
             {t('footer.github')}
           </a>
         </div>
-      </footer>
+        </footer>
     </main>
   );
 }

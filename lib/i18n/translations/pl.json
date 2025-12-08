@@ -28,6 +28,13 @@
       "description": "Wzór siatkowy pozwala powietrzu swobodnie krążyć wokół wyrobu."
     }
   },
+  "colors": {
+    "title": "Drukuj w dowolnym kolorze",
+    "subtitle": "Dopasuj blokery do swojego stylu. Działa z każdym kolorem filamentu!",
+    "color1": "Klasyczna terakota",
+    "color2": "Szałwiowa zieleń",
+    "color3": "Delikatny róż"
+  },
   "generator": {
     "title": "Stwórz swój szablon",
     "subtitle": "Wybierz parametry i przejdź do generatora",
