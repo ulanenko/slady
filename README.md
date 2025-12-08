@@ -2,7 +2,7 @@
 
 A free, open-source web application for generating custom 3D-printable sock blockers. Create perfectly sized blockers for drying your hand-knitted socks.
 
-**[Live Demo →](https://slady.vercel.app)** *(update with your actual URL)*
+**[Live Demo →](https://slady.vercel.app)** 
 
 ![Slady Preview](public/hero-image.png)
 
